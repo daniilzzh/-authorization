@@ -1,0 +1,7 @@
+.env
+deployments/terraform/.terraform/
+**/.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+crash.log
